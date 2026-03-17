@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - TechShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">TechShop</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="add.html">Add Product</a></li>
+                <li><a href="cart.html" class="active">Cart </a></li>
+            </ul>
+        </nav>
+    </header>
+<div class="cart-container">
+    <table class="cart-table">
+        <head>
+            <tr>
+                <th>Product</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Actions</th>
+            </tr>
+        </head>
+        <tbody>
+        </tbody>
+    </table>
+
+    <div class="cart-summary">
+        <div>
+            <div>
+                <span>Subtotal (0 items):</span>
+                <span>$0.00</span>
+            </div>
+            <div>
+                <span>Shipping:</span>
+                <span style="color: var(--success-color);">Free</span>
+            </div>
+            <div>
+                <span>Tax:</span>
+                <span>$0.00</span>
+            </div>
+            <hr>
+        </div>
+        <div class="total-price">Total: $0.00</div>
+        <div>
+            <a href="index.html" class="btn">Continue Shopping</a>
+            <button class="btn btn-success">Proceed to Checkout</button>
+        </div>
+    </div>
+</div>
+<div class="form-container" style="display: none;">
+    <div>
+        <div>🛒</div>
+        <h2>Your cart is empty</h2>
+        <p>Looks like you haven't added any items to your cart yet.</p>
+        <a href="index.html" class="btn btn-primary">Start Shopping</a>
+    </div>
+</div>
+    <footer>
+        <p>&copy; 2024 TechShop. All rights reserved. | Premium Electronics for Modern Life</p>
+    </footer>
+    <script src="cart.js"></script>
+</body>
+</html>

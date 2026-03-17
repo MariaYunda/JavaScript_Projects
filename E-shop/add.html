@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product - TechShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">TechShop</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="add.html" class="active">Add Product</a></li>
+                <li><a href="cart.html">Cart (3)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Add New Product</h1>
+
+        <div class="form-container">
+            <form action="#" method="post" name="add-form" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="product-name">Product Name</label>
+                    <input type="text" id="product-name" name="product-name" required placeholder="Enter product name">
+                </div>
+
+                <div class="form-group">
+                    <label for="product-year">Year</label>
+                    <input type="number" id="product-year" name="product-year" required min="2020" max="2030"
+                        placeholder="2024">
+                </div>
+
+                <div class="form-group">
+                    <label for="product-price">Price ($)</label>
+                    <input type="number" id="product-price" name="product-price" required step="0.01" min="0"
+                        placeholder="999.99">
+                </div>
+
+                <div class="form-group">
+                    <label for="cpu-model">CPU Model</label>
+                    <input type="text" id="cpu-model" name="cpu-model" required
+                        placeholder="e.g., Apple M3 Pro, Intel Core i7">
+                </div>
+
+                <div class="form-group">
+                    <label for="hard-disk-size">Hard Disk Size</label>
+                    <input type="text" id="hard-disk-size" name="hard-disk-size" required
+                        placeholder="e.g., 512 GB, 1 TB SSD">
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Add Product to Store</button>
+                </div>
+            </form>
+
+            <div
+                style="margin-top: 2rem; padding: 1rem; background: var(--gray-100); border-radius: var(--border-radius);">
+                <h3 style="margin-bottom: 1rem; color: var(--gray-900);">Preview</h3>
+                <div class="product-card" style="max-width: 300px;">
+                    <div class="product-image">
+                        Product Image Preview
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Product Name</h3>
+                        <p class="product-year">Year</p>
+                        <div class="product-price">$0.00</div>
+                        <div class="product-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">CPU Model:</span>
+                                <span class="spec-value">-</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Storage:</span>
+                                <span class="spec-value">-</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 TechShop. All rights reserved. | Premium Electronics for Modern Life</p>
+    </footer>
+    <script src="add.js"></script>
+</body>
+
+</html>
